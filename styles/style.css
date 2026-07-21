@@ -1,0 +1,22 @@
+body {
+    font-family: sans-serif;
+    background: darkgray;
+    text-align: center;
+    padding: 20px;
+}
+
+.title {
+    border-color: black;
+    background-color: white;
+    font-size: xx-large;
+}
+
+img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 16px auto;
+    border-radius: 8px;
+    touch-action: manipulation;
+}
